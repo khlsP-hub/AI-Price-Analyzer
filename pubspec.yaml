@@ -1,0 +1,14 @@
+name: ai_price_analyzer
+description: AI Gold Price Analyzer
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.68.0
+  sqflite: ^2.3.2
+  path_provider: ^2.1.2
+  flutter_local_notifications: ^17.1.0
+  http: ^1.2.1
